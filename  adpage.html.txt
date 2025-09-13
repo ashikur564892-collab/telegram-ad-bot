@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ad Page</title>
+</head>
+<body>
+  <h2>👉 অ্যাড দেখুন</h2>
+  <p>অ্যাড লোড হচ্ছে...</p>
+
+  <!-- অ্যাড কোড -->
+  <script src='//libtl.com/sdk.js' data-zone='9868608' data-sdk='show_9868608'></script>
+</body>
+</html>
